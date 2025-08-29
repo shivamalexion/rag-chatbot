@@ -1,0 +1,13 @@
+gradio
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pymupdf
+pdfplumber
+camelot-py[cv]
+pandas
+numpy
+scikit-learn
+torch
+transformers
